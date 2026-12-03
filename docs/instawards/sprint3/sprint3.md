@@ -154,11 +154,15 @@ ID anterior en los bundles revisados.
 
 Capturas del flujo desde la aplicación publicada:
 
+![Imagén del lote](image.png)
+
 ![Autorización de una wallet de trabajo desde el perfil Administrador](image-7.png)
 
 ![Confirmación de wallet para registrar el lote](image-8.png)
 
 ![Estado del anclaje consultado en la aplicación](image-9.png)
+
+![QR de consulta](image-3.png)
 
 ### Autorización y anclaje en el contrato vigente
 
@@ -174,12 +178,15 @@ contrato vigente `CDQ3KMIYUH76AVRII2CCR2CEXYRRL5HYAWSMB4VRZ6ZFHYGFU2NFDM5T`:
 - Índice del evento: `0`.
 - Hash registrado: `8a4c41e1e8ecf6803749f90c253d0d287125ce146d1f7ece542a81e6e3f73b94`.
 - La consulta desde la aplicación mostró un anclaje y que la última huella
-  coincide con la información actual del lote (captura [image-9](image-9.png)).
+  coincide con la información actual del lote (captura [Estado del anclaje consultado en la aplicación](image-9.png)).
+
+Capturas en stellar.expert [Wallet autorizada](image-10.png) e [Huella confirmada para café orgánico y QR de consulta](image-11.png) corresponden a
+operaciones del contrato vigente
+`CDQ3KMIYUH76AVRII2CCR2CEXYRRL5HYAWSMB4VRZ6ZFHYGFU2NFDM5T`;
 
 ### Rechazo de operación no autorizada en Testnet
 
-Después de confirmar el anclaje, el administrador revocó la wallet temporal con
-la transacción
+Después de confirmar el anclaje, el administrador revocó la wallet temporal con la transacción
 [3cd1f3fbf0ddb188f004a5dda7871c0c21cce30056aee0d2318968b30f94fb6f](https://stellar.expert/explorer/testnet/tx/3cd1f3fbf0ddb188f004a5dda7871c0c21cce30056aee0d2318968b30f94fb6f).
 Al simular otro `record_event` desde esa wallet, Stellar rechazó la operación
 con `HostError: Error(Contract, #1)`. La simulación falló antes del envío: no
@@ -189,11 +196,6 @@ Después del rechazo, la consulta mantuvo `event_count = 1` y el hash del índic
 `0` siguió siendo
 `8a4c41e1e8ecf6803749f90c253d0d287125ce146d1f7ece542a81e6e3f73b94`. La wallet
 temporal queda revocada al finalizar la prueba.
-
-Las capturas [image-10](image-10.png) e [image-11](image-11.png) corresponden a
-operaciones anteriores sobre el contrato
-`CBOJPR4LUMXN3YMO5QAM76XPIMYHFL23OYBGB5HHYSS45WCIXREQETNZ`; se conservan solo
-como referencia histórica y no como evidencia del contrato vigente.
 
 ### Prueba CLI previa (no usar para comparar el hash del lote)
 
