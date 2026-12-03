@@ -11,6 +11,21 @@ El alcance comprende:
 3. corregir fallos encontrados en la aplicación o el contrato;
 4. registrar resultados, configuración y límites conocidos.
 
+## Estado de revisión
+
+Revisión realizada el `2026-12-03` sobre el estado actual del repositorio:
+
+- Contrato: `CDQ3KMIYUH76AVRII2CCR2CEXYRRL5HYAWSMB4VRZ6ZFHYGFU2NFDM5T`.
+- Pruebas del contrato: `3` aprobadas, con autorización, revocación, historial
+  append-only y TTL verificados.
+- Cliente TypeScript: `pnpm typecheck` aprobado sin errores.
+- Artefacto WASM confirmado: `3439 bytes`.
+- SHA-256 confirmado:
+  `554eca407534c5ae22e0fd9c6bae59b977aa67d705037618d9a485f63febb253`.
+- Configuración pública de Testnet presente en `.env.example` y en el cliente.
+- Pendiente final: aislamiento RLS probado entre dos cuentas Supabase
+  autenticadas distintas.
+
 ## Configuración Testnet
 
 - Red: `Stellar Testnet`.
